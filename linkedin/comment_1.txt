@@ -1,0 +1,7 @@
+Even the forecasting backtest surprised me: on a seasonal series, seasonal naive won with MAE 3.29, while Holt linear — the "smarter" method — was worst at MAE 11.42.
+
+58 unit tests, all passing. Every number above is a simulation result measured from actual runs of this code, labeled as simulation, reproducible from a fixed seed.
+
+I build systems like this for warehouses, clinics, and stores that run on Arabic and English: booking systems, dashboards, forecasting, and automation that shows its numbers honestly.
+
+#Python #ReinforcementLearning #SupplyChain #InventoryManagement #MachineLearning #DataScience #ArabicTech #SoftwareEngineering

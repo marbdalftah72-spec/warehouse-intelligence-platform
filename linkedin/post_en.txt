@@ -1,0 +1,35 @@
+📦 I built a warehouse intelligence platform — and then I let five replenishment policies fight over the same 365 days of demand.
+
+The question behind it is simple and expensive: when should I reorder, how much, and what will each policy actually cost me?
+
+So I built the whole platform from scratch in pure Python (standard library only, zero dependencies):
+
+🏭 A multi-product simulation environment — stochastic daily demand with weekly seasonality and trend, lead-time pipelines, capacity caps, and holding / shortage / ordering costs tracked per SKU.
+
+📈 Six demand-forecasting methods implemented from scratch — moving average, weighted moving average, exponential smoothing, Holt linear, seasonal naive, and linear regression — with a backtester that ranks them by MAE, RMSE, and MAPE so the data picks the method, not habit.
+
+🧮 Reorder optimization — EOQ, safety stock, reorder point, and order-up-to levels, with service-level factors computed from an inverse-normal approximation I implemented myself.
+
+🤖 Five replenishment policies: random, reorder point, base stock, greedy, and a Q-learning agent I implemented from scratch — bucketed inventory/pipeline states, epsilon decay, per-SKU Q-tables, no libraries.
+
+🎛️ A scenario planner with seven shocks (demand surge +40%, supplier delay +4 days, storage cost x2, stockout penalty x3, combined crisis…), a KPI engine (fill rate, turnover, days of supply, stockout days), SQLite persistence, CSV import/export, a JSON API, a CLI, and an Arabic RTL + English dashboard.
+
+Then I measured. Simulation, 5 products, 365 days, identical demand stream for every policy:
+
+• Reorder point: cost 12,892.66 — fill rate 97.71% — 826 lost units
+• Q-learning: cost 13,233.98 — fill rate 99.40% — 216 lost units
+• Random: cost 53,901.59 — fill rate 67.97% — 11,529 lost units
+• Greedy: cost 54,423.18 — fill rate 97.66% — 1,807 orders placed
+• Base stock: cost 60,950.97 — fill rate 100% — zero lost units
+
+The honest result: the classic reorder-point policy was the cheapest. My Q-learning agent cost 2.65% more, but cut lost sales from 826 to 216 units. And base stock never stocked out once — at 4.7x the cost of reorder point, because ordering almost every day is not free. Perfect service has a price, and now I can show exactly what it is.
+
+During training, the Q-learning agent's average episode cost fell from 26,490.93 to 8,771.36 over 300 episodes. Across five different demand seeds it averaged 99.33% fill rate against reorder point's 97.62%. In the scenario planner, Q-learning won the demand-surge, supplier-delay, and stockout-penalty scenarios, while reorder point won the calmer ones. No single policy wins everywhere — that is the real lesson.
+
+Even the forecasting backtest surprised me: on a seasonal series, seasonal naive won with MAE 3.29, while Holt linear — the "smarter" method — was worst at MAE 11.42.
+
+58 unit tests, all passing. Every number above is a simulation result measured from actual runs of this code, labeled as simulation, reproducible from a fixed seed.
+
+I build systems like this for warehouses, clinics, and stores that run on Arabic and English: booking systems, dashboards, forecasting, and automation that shows its numbers honestly.
+
+#Python #ReinforcementLearning #SupplyChain #InventoryManagement #MachineLearning #DataScience #ArabicTech #SoftwareEngineering

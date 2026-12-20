@@ -1,0 +1,6 @@
+total_cost,cost_per_day,fill_rate_pct,lost_sales_units,orders_placed,avg_inventory_units,inventory_turnover,days_of_supply,stockout_sku_days,holding_cost,shortage_cost,ordering_cost,policy,cost_vs_best_pct
+12892.66,35.32,97.71,826,184,448.6,80.23,4.5,85,4824.16,2793.5,5275.0,reorder_point,0.0
+13233.98,36.26,99.4,216,202,610.6,58.95,6.2,32,7053.98,575.0,5605.0,q_learning,2.65
+53901.59,147.68,67.97,11529,513,225.1,159.89,2.3,710,2593.59,36828.0,14480.0,random,318.08
+54423.18,149.1,97.66,844,1807,83.9,429.09,0.9,185,932.18,2911.0,50580.0,greedy,322.13
+60950.97,166.99,100.0,0,1819,904.4,39.8,9.2,0,10030.97,0.0,50920.0,base_stock,372.76

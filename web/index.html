@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة ذكاء المخازن | Warehouse Intelligence</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1 data-ar="منصة ذكاء المخازن" data-en="Warehouse Intelligence Platform">منصة ذكاء المخازن</h1>
+    <p data-ar="محاكاة مخزون، تنبؤ بالطلب، تحسين نقاط إعادة الطلب، ومقارنة سياسات تعلم معزز"
+       data-en="Inventory simulation, demand forecasting, reorder optimization, RL policy comparison">محاكاة مخزون، تنبؤ بالطلب، تحسين نقاط إعادة الطلب، ومقارنة سياسات تعلم معزز</p>
+  </div>
+  <button id="langBtn" type="button">English</button>
+</header>
+<main>
+  <section class="cards" id="kpiCards"></section>
+  <section class="panel">
+    <div class="panel-head">
+      <h2 data-ar="مقارنة السياسات (محاكاة ٣٦٥ يومًا)" data-en="Policy comparison (365-day simulation)">مقارنة السياسات (محاكاة ٣٦٥ يومًا)</h2>
+      <button id="runBtn" type="button" data-ar="تشغيل المحاكاة" data-en="Run simulation">تشغيل المحاكاة</button>
+    </div>
+    <div id="status"></div>
+    <table id="policyTable"><thead></thead><tbody></tbody></table>
+    <canvas id="costChart" width="1100" height="360"></canvas>
+  </section>
+  <section class="panel">
+    <h2 data-ar="مخطط السيناريوهات" data-en="Scenario planner">مخطط السيناريوهات</h2>
+    <button id="scenarioBtn" type="button" data-ar="تشغيل السيناريوهات" data-en="Run scenarios">تشغيل السيناريوهات</button>
+    <table id="scenarioTable"><thead></thead><tbody></tbody></table>
+  </section>
+  <section class="panel">
+    <h2 data-ar="التنبؤ بالطلب" data-en="Demand forecasting">التنبؤ بالطلب</h2>
+    <p data-ar="الصق سلسلة طلب يومية مفصولة بفواصل، وسيختار النظام أفضل طريقة بالاختبار الرجعي."
+       data-en="Paste a daily demand series separated by commas; the system picks the best method by backtesting.">الصق سلسلة طلب يومية مفصولة بفواصل، وسيختار النظام أفضل طريقة بالاختبار الرجعي.</p>
+    <textarea id="seriesInput" rows="4"></textarea>
+    <button id="forecastBtn" type="button" data-ar="تنبؤ" data-en="Forecast">تنبؤ</button>
+    <pre id="forecastOut"></pre>
+  </section>
+</main>
+<footer data-ar="نتائج المحاكاة أرقام مقاسة من تشغيل فعلي للنموذج، وليست مبيعات حقيقية."
+        data-en="Simulation results are measured from actual model runs, not real sales.">نتائج المحاكاة أرقام مقاسة من تشغيل فعلي للنموذج، وليست مبيعات حقيقية.</footer>
+<script src="/app.js"></script>
+</body>
+</html>

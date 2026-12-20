@@ -1,0 +1,1877 @@
+{
+  "label": "simulation — measured from actual model runs, not real sales",
+  "products": 5,
+  "horizon_days": 365,
+  "seed": 42,
+  "q_training": {
+    "episodes": 300,
+    "first50_avg_cost": 26490.932099999998,
+    "last50_avg_cost": 8771.359499999999,
+    "states_learned": 215
+  },
+  "policies_seed42": [
+    {
+      "total_cost": 12892.66,
+      "cost_per_day": 35.32,
+      "fill_rate_pct": 97.71,
+      "lost_sales_units": 826,
+      "orders_placed": 184,
+      "avg_inventory_units": 448.6,
+      "inventory_turnover": 80.23,
+      "days_of_supply": 4.5,
+      "stockout_sku_days": 85,
+      "holding_cost": 4824.16,
+      "shortage_cost": 2793.5,
+      "ordering_cost": 5275.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 97.55,
+          "total_cost": 2900.31,
+          "avg_inventory": 97.7,
+          "stockout_days": 18,
+          "orders": 40
+        },
+        "SKU-002": {
+          "fill_rate_pct": 97.13,
+          "total_cost": 3324.2,
+          "avg_inventory": 66.8,
+          "stockout_days": 19,
+          "orders": 38
+        },
+        "SKU-003": {
+          "fill_rate_pct": 97.41,
+          "total_cost": 3185.24,
+          "avg_inventory": 82.3,
+          "stockout_days": 17,
+          "orders": 42
+        },
+        "SKU-004": {
+          "fill_rate_pct": 98.17,
+          "total_cost": 2461.36,
+          "avg_inventory": 125.2,
+          "stockout_days": 19,
+          "orders": 41
+        },
+        "SKU-005": {
+          "fill_rate_pct": 98.04,
+          "total_cost": 1021.55,
+          "avg_inventory": 76.6,
+          "stockout_days": 12,
+          "orders": 23
+        }
+      },
+      "policy": "reorder_point",
+      "cost_vs_best_pct": 0.0
+    },
+    {
+      "total_cost": 13233.98,
+      "cost_per_day": 36.26,
+      "fill_rate_pct": 99.4,
+      "lost_sales_units": 216,
+      "orders_placed": 202,
+      "avg_inventory_units": 610.6,
+      "inventory_turnover": 58.95,
+      "days_of_supply": 6.2,
+      "stockout_sku_days": 32,
+      "holding_cost": 7053.98,
+      "shortage_cost": 575.0,
+      "ordering_cost": 5605.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 98.49,
+          "total_cost": 2712.57,
+          "avg_inventory": 105.3,
+          "stockout_days": 16,
+          "orders": 39
+        },
+        "SKU-002": {
+          "fill_rate_pct": 99.98,
+          "total_cost": 3422.05,
+          "avg_inventory": 112.4,
+          "stockout_days": 1,
+          "orders": 39
+        },
+        "SKU-003": {
+          "fill_rate_pct": 99.93,
+          "total_cost": 3428.36,
+          "avg_inventory": 151.3,
+          "stockout_days": 1,
+          "orders": 40
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 2223.02,
+          "avg_inventory": 174.4,
+          "stockout_days": 0,
+          "orders": 38
+        },
+        "SKU-005": {
+          "fill_rate_pct": 97.79,
+          "total_cost": 1447.98,
+          "avg_inventory": 67.2,
+          "stockout_days": 14,
+          "orders": 46
+        }
+      },
+      "policy": "q_learning",
+      "cost_vs_best_pct": 2.65
+    },
+    {
+      "total_cost": 53901.59,
+      "cost_per_day": 147.68,
+      "fill_rate_pct": 67.97,
+      "lost_sales_units": 11529,
+      "orders_placed": 513,
+      "avg_inventory_units": 225.1,
+      "inventory_turnover": 159.89,
+      "days_of_supply": 2.3,
+      "stockout_sku_days": 710,
+      "holding_cost": 2593.59,
+      "shortage_cost": 36828.0,
+      "ordering_cost": 14480.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 67.72,
+          "total_cost": 12369.54,
+          "avg_inventory": 71.8,
+          "stockout_days": 135,
+          "orders": 109
+        },
+        "SKU-002": {
+          "fill_rate_pct": 62.82,
+          "total_cost": 13842.45,
+          "avg_inventory": 19.9,
+          "stockout_days": 160,
+          "orders": 98
+        },
+        "SKU-003": {
+          "fill_rate_pct": 76.88,
+          "total_cost": 10850.0,
+          "avg_inventory": 66.7,
+          "stockout_days": 91,
+          "orders": 114
+        },
+        "SKU-004": {
+          "fill_rate_pct": 69.47,
+          "total_cost": 11726.4,
+          "avg_inventory": 57.7,
+          "stockout_days": 133,
+          "orders": 104
+        },
+        "SKU-005": {
+          "fill_rate_pct": 54.31,
+          "total_cost": 5113.2,
+          "avg_inventory": 9.0,
+          "stockout_days": 191,
+          "orders": 88
+        }
+      },
+      "policy": "random",
+      "cost_vs_best_pct": 318.08
+    },
+    {
+      "total_cost": 54423.18,
+      "cost_per_day": 149.1,
+      "fill_rate_pct": 97.66,
+      "lost_sales_units": 844,
+      "orders_placed": 1807,
+      "avg_inventory_units": 83.9,
+      "inventory_turnover": 429.09,
+      "days_of_supply": 0.9,
+      "stockout_sku_days": 185,
+      "holding_cost": 932.18,
+      "shortage_cost": 2911.0,
+      "ordering_cost": 50580.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 98.61,
+          "total_cost": 11417.07,
+          "avg_inventory": 18.3,
+          "stockout_days": 29,
+          "orders": 362
+        },
+        "SKU-002": {
+          "fill_rate_pct": 97.71,
+          "total_cost": 13547.4,
+          "avg_inventory": 12.2,
+          "stockout_days": 34,
+          "orders": 363
+        },
+        "SKU-003": {
+          "fill_rate_pct": 94.93,
+          "total_cost": 12391.88,
+          "avg_inventory": 18.2,
+          "stockout_days": 50,
+          "orders": 357
+        },
+        "SKU-004": {
+          "fill_rate_pct": 99.58,
+          "total_cost": 9349.06,
+          "avg_inventory": 28.0,
+          "stockout_days": 11,
+          "orders": 361
+        },
+        "SKU-005": {
+          "fill_rate_pct": 94.5,
+          "total_cost": 7717.77,
+          "avg_inventory": 7.3,
+          "stockout_days": 61,
+          "orders": 364
+        }
+      },
+      "policy": "greedy",
+      "cost_vs_best_pct": 322.13
+    },
+    {
+      "total_cost": 60950.97,
+      "cost_per_day": 166.99,
+      "fill_rate_pct": 100.0,
+      "lost_sales_units": 0,
+      "orders_placed": 1819,
+      "avg_inventory_units": 904.4,
+      "inventory_turnover": 39.8,
+      "days_of_supply": 9.2,
+      "stockout_sku_days": 0,
+      "holding_cost": 10030.97,
+      "shortage_cost": 0.0,
+      "ordering_cost": 50920.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13261.59,
+          "avg_inventory": 211.1,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-002": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 15262.65,
+          "avg_inventory": 136.3,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13418.72,
+          "avg_inventory": 181.4,
+          "stockout_days": 0,
+          "orders": 359
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 11231.46,
+          "avg_inventory": 288.6,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-005": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 7776.55,
+          "avg_inventory": 87.0,
+          "stockout_days": 0,
+          "orders": 365
+        }
+      },
+      "policy": "base_stock",
+      "cost_vs_best_pct": 372.76
+    }
+  ],
+  "policies_5seed": {
+    "random": {
+      "mean_cost": 55797.26,
+      "min_cost": 54039.24,
+      "max_cost": 59249.84,
+      "mean_fill_rate_pct": 66.71
+    },
+    "reorder_point": {
+      "mean_cost": 12937.5,
+      "min_cost": 12776.43,
+      "max_cost": 13198.03,
+      "mean_fill_rate_pct": 97.62
+    },
+    "base_stock": {
+      "mean_cost": 60976.63,
+      "min_cost": 60892.56,
+      "max_cost": 61059.71,
+      "mean_fill_rate_pct": 100.0
+    },
+    "greedy": {
+      "mean_cost": 54742.22,
+      "min_cost": 54319.15,
+      "max_cost": 55170.18,
+      "mean_fill_rate_pct": 97.55
+    },
+    "q_learning": {
+      "mean_cost": 13183.29,
+      "min_cost": 13118.57,
+      "max_cost": 13234.22,
+      "mean_fill_rate_pct": 99.33
+    }
+  },
+  "scenarios": [
+    {
+      "total_cost": 12892.66,
+      "cost_per_day": 35.32,
+      "fill_rate_pct": 97.71,
+      "lost_sales_units": 826,
+      "orders_placed": 184,
+      "avg_inventory_units": 448.6,
+      "inventory_turnover": 80.23,
+      "days_of_supply": 4.5,
+      "stockout_sku_days": 85,
+      "holding_cost": 4824.16,
+      "shortage_cost": 2793.5,
+      "ordering_cost": 5275.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 97.55,
+          "total_cost": 2900.31,
+          "avg_inventory": 97.7,
+          "stockout_days": 18,
+          "orders": 40
+        },
+        "SKU-002": {
+          "fill_rate_pct": 97.13,
+          "total_cost": 3324.2,
+          "avg_inventory": 66.8,
+          "stockout_days": 19,
+          "orders": 38
+        },
+        "SKU-003": {
+          "fill_rate_pct": 97.41,
+          "total_cost": 3185.24,
+          "avg_inventory": 82.3,
+          "stockout_days": 17,
+          "orders": 42
+        },
+        "SKU-004": {
+          "fill_rate_pct": 98.17,
+          "total_cost": 2461.36,
+          "avg_inventory": 125.2,
+          "stockout_days": 19,
+          "orders": 41
+        },
+        "SKU-005": {
+          "fill_rate_pct": 98.04,
+          "total_cost": 1021.55,
+          "avg_inventory": 76.6,
+          "stockout_days": 12,
+          "orders": 23
+        }
+      },
+      "scenario": "baseline",
+      "policy": "reorder_point"
+    },
+    {
+      "total_cost": 60950.97,
+      "cost_per_day": 166.99,
+      "fill_rate_pct": 100.0,
+      "lost_sales_units": 0,
+      "orders_placed": 1819,
+      "avg_inventory_units": 904.4,
+      "inventory_turnover": 39.8,
+      "days_of_supply": 9.2,
+      "stockout_sku_days": 0,
+      "holding_cost": 10030.97,
+      "shortage_cost": 0.0,
+      "ordering_cost": 50920.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13261.59,
+          "avg_inventory": 211.1,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-002": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 15262.65,
+          "avg_inventory": 136.3,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13418.72,
+          "avg_inventory": 181.4,
+          "stockout_days": 0,
+          "orders": 359
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 11231.46,
+          "avg_inventory": 288.6,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-005": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 7776.55,
+          "avg_inventory": 87.0,
+          "stockout_days": 0,
+          "orders": 365
+        }
+      },
+      "scenario": "baseline",
+      "policy": "base_stock"
+    },
+    {
+      "total_cost": 54423.18,
+      "cost_per_day": 149.1,
+      "fill_rate_pct": 97.66,
+      "lost_sales_units": 844,
+      "orders_placed": 1807,
+      "avg_inventory_units": 83.9,
+      "inventory_turnover": 429.09,
+      "days_of_supply": 0.9,
+      "stockout_sku_days": 185,
+      "holding_cost": 932.18,
+      "shortage_cost": 2911.0,
+      "ordering_cost": 50580.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 98.61,
+          "total_cost": 11417.07,
+          "avg_inventory": 18.3,
+          "stockout_days": 29,
+          "orders": 362
+        },
+        "SKU-002": {
+          "fill_rate_pct": 97.71,
+          "total_cost": 13547.4,
+          "avg_inventory": 12.2,
+          "stockout_days": 34,
+          "orders": 363
+        },
+        "SKU-003": {
+          "fill_rate_pct": 94.93,
+          "total_cost": 12391.88,
+          "avg_inventory": 18.2,
+          "stockout_days": 50,
+          "orders": 357
+        },
+        "SKU-004": {
+          "fill_rate_pct": 99.58,
+          "total_cost": 9349.06,
+          "avg_inventory": 28.0,
+          "stockout_days": 11,
+          "orders": 361
+        },
+        "SKU-005": {
+          "fill_rate_pct": 94.5,
+          "total_cost": 7717.77,
+          "avg_inventory": 7.3,
+          "stockout_days": 61,
+          "orders": 364
+        }
+      },
+      "scenario": "baseline",
+      "policy": "greedy"
+    },
+    {
+      "total_cost": 13233.98,
+      "cost_per_day": 36.26,
+      "fill_rate_pct": 99.4,
+      "lost_sales_units": 216,
+      "orders_placed": 202,
+      "avg_inventory_units": 610.6,
+      "inventory_turnover": 58.95,
+      "days_of_supply": 6.2,
+      "stockout_sku_days": 32,
+      "holding_cost": 7053.98,
+      "shortage_cost": 575.0,
+      "ordering_cost": 5605.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 98.49,
+          "total_cost": 2712.57,
+          "avg_inventory": 105.3,
+          "stockout_days": 16,
+          "orders": 39
+        },
+        "SKU-002": {
+          "fill_rate_pct": 99.98,
+          "total_cost": 3422.05,
+          "avg_inventory": 112.4,
+          "stockout_days": 1,
+          "orders": 39
+        },
+        "SKU-003": {
+          "fill_rate_pct": 99.93,
+          "total_cost": 3428.36,
+          "avg_inventory": 151.3,
+          "stockout_days": 1,
+          "orders": 40
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 2223.02,
+          "avg_inventory": 174.4,
+          "stockout_days": 0,
+          "orders": 38
+        },
+        "SKU-005": {
+          "fill_rate_pct": 97.79,
+          "total_cost": 1447.98,
+          "avg_inventory": 67.2,
+          "stockout_days": 14,
+          "orders": 46
+        }
+      },
+      "scenario": "baseline",
+      "policy": "q_learning"
+    },
+    {
+      "total_cost": 31812.2,
+      "cost_per_day": 87.16,
+      "fill_rate_pct": 87.3,
+      "lost_sales_units": 6420,
+      "orders_placed": 229,
+      "avg_inventory_units": 349.7,
+      "inventory_turnover": 144.55,
+      "days_of_supply": 2.5,
+      "stockout_sku_days": 355,
+      "holding_cost": 3688.2,
+      "shortage_cost": 21579.0,
+      "ordering_cost": 6545.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 88.86,
+          "total_cost": 6394.62,
+          "avg_inventory": 77.1,
+          "stockout_days": 66,
+          "orders": 51
+        },
+        "SKU-002": {
+          "fill_rate_pct": 82.71,
+          "total_cost": 9052.25,
+          "avg_inventory": 50.0,
+          "stockout_days": 82,
+          "orders": 45
+        },
+        "SKU-003": {
+          "fill_rate_pct": 87.13,
+          "total_cost": 7438.76,
+          "avg_inventory": 57.4,
+          "stockout_days": 81,
+          "orders": 52
+        },
+        "SKU-004": {
+          "fill_rate_pct": 88.33,
+          "total_cost": 6754.68,
+          "avg_inventory": 103.4,
+          "stockout_days": 70,
+          "orders": 52
+        },
+        "SKU-005": {
+          "fill_rate_pct": 87.53,
+          "total_cost": 2171.89,
+          "avg_inventory": 61.7,
+          "stockout_days": 56,
+          "orders": 29
+        }
+      },
+      "scenario": "demand_surge_+40pct",
+      "policy": "reorder_point"
+    },
+    {
+      "total_cost": 59051.17,
+      "cost_per_day": 161.78,
+      "fill_rate_pct": 100.0,
+      "lost_sales_units": 0,
+      "orders_placed": 1824,
+      "avg_inventory_units": 727.5,
+      "inventory_turnover": 69.47,
+      "days_of_supply": 5.3,
+      "stockout_sku_days": 0,
+      "holding_cost": 7981.17,
+      "shortage_cost": 0.0,
+      "ordering_cost": 51070.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 12849.99,
+          "avg_inventory": 173.5,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-002": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 14611.25,
+          "avg_inventory": 100.6,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13009.96,
+          "avg_inventory": 143.1,
+          "stockout_days": 0,
+          "orders": 364
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 10950.36,
+          "avg_inventory": 250.0,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-005": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 7629.61,
+          "avg_inventory": 60.2,
+          "stockout_days": 0,
+          "orders": 365
+        }
+      },
+      "scenario": "demand_surge_+40pct",
+      "policy": "base_stock"
+    },
+    {
+      "total_cost": 82174.4,
+      "cost_per_day": 225.14,
+      "fill_rate_pct": 81.54,
+      "lost_sales_units": 9331,
+      "orders_placed": 1810,
+      "avg_inventory_units": 16.5,
+      "inventory_turnover": 3071.69,
+      "days_of_supply": 0.1,
+      "stockout_sku_days": 1175,
+      "holding_cost": 190.4,
+      "shortage_cost": 31334.0,
+      "ordering_cost": 50650.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 81.88,
+          "total_cost": 17464.35,
+          "avg_inventory": 3.1,
+          "stockout_days": 235,
+          "orders": 363
+        },
+        "SKU-002": {
+          "fill_rate_pct": 78.07,
+          "total_cost": 20954.1,
+          "avg_inventory": 1.6,
+          "stockout_days": 261,
+          "orders": 360
+        },
+        "SKU-003": {
+          "fill_rate_pct": 76.87,
+          "total_cost": 19972.24,
+          "avg_inventory": 5.9,
+          "stockout_days": 205,
+          "orders": 361
+        },
+        "SKU-004": {
+          "fill_rate_pct": 87.97,
+          "total_cost": 13930.46,
+          "avg_inventory": 4.9,
+          "stockout_days": 197,
+          "orders": 362
+        },
+        "SKU-005": {
+          "fill_rate_pct": 74.46,
+          "total_cost": 9853.25,
+          "avg_inventory": 1.0,
+          "stockout_days": 277,
+          "orders": 364
+        }
+      },
+      "scenario": "demand_surge_+40pct",
+      "policy": "greedy"
+    },
+    {
+      "total_cost": 20956.41,
+      "cost_per_day": 57.41,
+      "fill_rate_pct": 95.22,
+      "lost_sales_units": 2415,
+      "orders_placed": 273,
+      "avg_inventory_units": 488.3,
+      "inventory_turnover": 103.5,
+      "days_of_supply": 3.5,
+      "stockout_sku_days": 168,
+      "holding_cost": 5632.41,
+      "shortage_cost": 7709.0,
+      "ordering_cost": 7615.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 91.19,
+          "total_cost": 5586.27,
+          "avg_inventory": 82.8,
+          "stockout_days": 59,
+          "orders": 50
+        },
+        "SKU-002": {
+          "fill_rate_pct": 94.28,
+          "total_cost": 5626.15,
+          "avg_inventory": 89.7,
+          "stockout_days": 33,
+          "orders": 52
+        },
+        "SKU-003": {
+          "fill_rate_pct": 97.77,
+          "total_cost": 4466.0,
+          "avg_inventory": 120.8,
+          "stockout_days": 16,
+          "orders": 61
+        },
+        "SKU-004": {
+          "fill_rate_pct": 98.99,
+          "total_cost": 2761.48,
+          "avg_inventory": 141.3,
+          "stockout_days": 14,
+          "orders": 53
+        },
+        "SKU-005": {
+          "fill_rate_pct": 89.24,
+          "total_cost": 2516.51,
+          "avg_inventory": 53.8,
+          "stockout_days": 46,
+          "orders": 57
+        }
+      },
+      "scenario": "demand_surge_+40pct",
+      "policy": "q_learning"
+    },
+    {
+      "total_cost": 10093.6,
+      "cost_per_day": 27.65,
+      "fill_rate_pct": 99.93,
+      "lost_sales_units": 18,
+      "orders_placed": 132,
+      "avg_inventory_units": 570.2,
+      "inventory_turnover": 44.08,
+      "days_of_supply": 8.3,
+      "stockout_sku_days": 5,
+      "holding_cost": 6263.6,
+      "shortage_cost": 50.0,
+      "ordering_cost": 3780.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 99.92,
+          "total_cost": 2229.3,
+          "avg_inventory": 122.8,
+          "stockout_days": 1,
+          "orders": 29
+        },
+        "SKU-002": {
+          "fill_rate_pct": 99.97,
+          "total_cost": 2648.3,
+          "avg_inventory": 93.1,
+          "stockout_days": 1,
+          "orders": 27
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 2517.36,
+          "avg_inventory": 110.8,
+          "stockout_days": 0,
+          "orders": 30
+        },
+        "SKU-004": {
+          "fill_rate_pct": 99.85,
+          "total_cost": 1835.2,
+          "avg_inventory": 148.0,
+          "stockout_days": 3,
+          "orders": 29
+        },
+        "SKU-005": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 863.44,
+          "avg_inventory": 95.6,
+          "stockout_days": 0,
+          "orders": 17
+        }
+      },
+      "scenario": "demand_drop_-30pct",
+      "policy": "reorder_point"
+    },
+    {
+      "total_cost": 61976.18,
+      "cost_per_day": 169.8,
+      "fill_rate_pct": 100.0,
+      "lost_sales_units": 0,
+      "orders_placed": 1801,
+      "avg_inventory_units": 1036.4,
+      "inventory_turnover": 24.25,
+      "days_of_supply": 15.1,
+      "stockout_sku_days": 0,
+      "holding_cost": 11561.18,
+      "shortage_cost": 0.0,
+      "ordering_cost": 50415.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13569.6,
+          "avg_inventory": 239.2,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-002": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 15682.25,
+          "avg_inventory": 163.1,
+          "stockout_days": 0,
+          "orders": 363
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13502.0,
+          "avg_inventory": 209.7,
+          "stockout_days": 0,
+          "orders": 348
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 11416.58,
+          "avg_inventory": 317.3,
+          "stockout_days": 0,
+          "orders": 364
+        },
+        "SKU-005": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 7805.75,
+          "avg_inventory": 107.0,
+          "stockout_days": 0,
+          "orders": 361
+        }
+      },
+      "scenario": "demand_drop_-30pct",
+      "policy": "base_stock"
+    },
+    {
+      "total_cost": 52269.74,
+      "cost_per_day": 143.2,
+      "fill_rate_pct": 99.98,
+      "lost_sales_units": 5,
+      "orders_placed": 1784,
+      "avg_inventory_units": 203.9,
+      "inventory_turnover": 123.24,
+      "days_of_supply": 3.0,
+      "stockout_sku_days": 2,
+      "holding_cost": 2320.74,
+      "shortage_cost": 14.0,
+      "ordering_cost": 49935.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 11324.64,
+          "avg_inventory": 45.2,
+          "stockout_days": 0,
+          "orders": 361
+        },
+        "SKU-002": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13275.05,
+          "avg_inventory": 37.0,
+          "stockout_days": 0,
+          "orders": 360
+        },
+        "SKU-003": {
+          "fill_rate_pct": 99.96,
+          "total_cost": 10967.96,
+          "avg_inventory": 41.8,
+          "stockout_days": 1,
+          "orders": 345
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 9387.6,
+          "avg_inventory": 56.5,
+          "stockout_days": 0,
+          "orders": 359
+        },
+        "SKU-005": {
+          "fill_rate_pct": 99.88,
+          "total_cost": 7314.49,
+          "avg_inventory": 23.5,
+          "stockout_days": 1,
+          "orders": 359
+        }
+      },
+      "scenario": "demand_drop_-30pct",
+      "policy": "greedy"
+    },
+    {
+      "total_cost": 11355.05,
+      "cost_per_day": 31.11,
+      "fill_rate_pct": 99.99,
+      "lost_sales_units": 3,
+      "orders_placed": 141,
+      "avg_inventory_units": 665.6,
+      "inventory_turnover": 37.76,
+      "days_of_supply": 9.7,
+      "stockout_sku_days": 2,
+      "holding_cost": 7444.05,
+      "shortage_cost": 6.0,
+      "ordering_cost": 3905.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 2227.8,
+          "avg_inventory": 129.5,
+          "stockout_days": 0,
+          "orders": 27
+        },
+        "SKU-002": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 2939.75,
+          "avg_inventory": 109.3,
+          "stockout_days": 0,
+          "orders": 27
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 2947.44,
+          "avg_inventory": 144.3,
+          "stockout_days": 0,
+          "orders": 28
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 2160.12,
+          "avg_inventory": 206.9,
+          "stockout_days": 0,
+          "orders": 26
+        },
+        "SKU-005": {
+          "fill_rate_pct": 99.88,
+          "total_cost": 1079.94,
+          "avg_inventory": 75.6,
+          "stockout_days": 2,
+          "orders": 33
+        }
+      },
+      "scenario": "demand_drop_-30pct",
+      "policy": "q_learning"
+    },
+    {
+      "total_cost": 41481.49,
+      "cost_per_day": 113.65,
+      "fill_rate_pct": 70.57,
+      "lost_sales_units": 10593,
+      "orders_placed": 133,
+      "avg_inventory_units": 308.3,
+      "inventory_turnover": 116.73,
+      "days_of_supply": 3.1,
+      "stockout_sku_days": 558,
+      "holding_cost": 3264.99,
+      "shortage_cost": 34416.5,
+      "ordering_cost": 3800.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 69.13,
+          "total_cost": 9499.83,
+          "avg_inventory": 64.8,
+          "stockout_days": 125,
+          "orders": 28
+        },
+        "SKU-002": {
+          "fill_rate_pct": 71.83,
+          "total_cost": 9417.05,
+          "avg_inventory": 45.0,
+          "stockout_days": 115,
+          "orders": 28
+        },
+        "SKU-003": {
+          "fill_rate_pct": 69.79,
+          "total_cost": 10116.8,
+          "avg_inventory": 53.5,
+          "stockout_days": 117,
+          "orders": 30
+        },
+        "SKU-004": {
+          "fill_rate_pct": 68.55,
+          "total_cost": 10301.34,
+          "avg_inventory": 86.8,
+          "stockout_days": 121,
+          "orders": 28
+        },
+        "SKU-005": {
+          "fill_rate_pct": 79.98,
+          "total_cost": 2146.47,
+          "avg_inventory": 58.2,
+          "stockout_days": 80,
+          "orders": 19
+        }
+      },
+      "scenario": "supplier_delay_+4d",
+      "policy": "reorder_point"
+    },
+    {
+      "total_cost": 56605.35,
+      "cost_per_day": 155.08,
+      "fill_rate_pct": 99.99,
+      "lost_sales_units": 3,
+      "orders_placed": 1819,
+      "avg_inventory_units": 509.6,
+      "inventory_turnover": 70.64,
+      "days_of_supply": 5.2,
+      "stockout_sku_days": 1,
+      "holding_cost": 5670.35,
+      "shortage_cost": 15.0,
+      "ordering_cost": 50920.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 12228.21,
+          "avg_inventory": 116.7,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-002": {
+          "fill_rate_pct": 99.94,
+          "total_cost": 14199.7,
+          "avg_inventory": 77.2,
+          "stockout_days": 1,
+          "orders": 365
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 12301.16,
+          "avg_inventory": 104.9,
+          "stockout_days": 0,
+          "orders": 359
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 10315.7,
+          "avg_inventory": 163.1,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-005": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 7560.58,
+          "avg_inventory": 47.6,
+          "stockout_days": 0,
+          "orders": 365
+        }
+      },
+      "scenario": "supplier_delay_+4d",
+      "policy": "base_stock"
+    },
+    {
+      "total_cost": 94929.12,
+      "cost_per_day": 260.08,
+      "fill_rate_pct": 59.99,
+      "lost_sales_units": 14402,
+      "orders_placed": 1753,
+      "avg_inventory_units": 11.7,
+      "inventory_turnover": 3088.34,
+      "days_of_supply": 0.1,
+      "stockout_sku_days": 1381,
+      "holding_cost": 138.62,
+      "shortage_cost": 45755.5,
+      "ordering_cost": 49035.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 58.61,
+          "total_cost": 21120.21,
+          "avg_inventory": 1.9,
+          "stockout_days": 315,
+          "orders": 348
+        },
+        "SKU-002": {
+          "fill_rate_pct": 65.98,
+          "total_cost": 21588.9,
+          "avg_inventory": 2.1,
+          "stockout_days": 269,
+          "orders": 353
+        },
+        "SKU-003": {
+          "fill_rate_pct": 61.84,
+          "total_cost": 21058.2,
+          "avg_inventory": 3.6,
+          "stockout_days": 239,
+          "orders": 345
+        },
+        "SKU-004": {
+          "fill_rate_pct": 55.22,
+          "total_cost": 21534.92,
+          "avg_inventory": 2.4,
+          "stockout_days": 309,
+          "orders": 350
+        },
+        "SKU-005": {
+          "fill_rate_pct": 65.74,
+          "total_cost": 9626.9,
+          "avg_inventory": 1.6,
+          "stockout_days": 249,
+          "orders": 357
+        }
+      },
+      "scenario": "supplier_delay_+4d",
+      "policy": "greedy"
+    },
+    {
+      "total_cost": 30439.05,
+      "cost_per_day": 83.39,
+      "fill_rate_pct": 81.1,
+      "lost_sales_units": 6803,
+      "orders_placed": 169,
+      "avg_inventory_units": 418.8,
+      "inventory_turnover": 85.94,
+      "days_of_supply": 4.2,
+      "stockout_sku_days": 355,
+      "holding_cost": 4934.55,
+      "shortage_cost": 20804.5,
+      "ordering_cost": 4700.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 71.05,
+          "total_cost": 9061.74,
+          "avg_inventory": 70.0,
+          "stockout_days": 116,
+          "orders": 28
+        },
+        "SKU-002": {
+          "fill_rate_pct": 87.09,
+          "total_cost": 6202.75,
+          "avg_inventory": 83.4,
+          "stockout_days": 54,
+          "orders": 34
+        },
+        "SKU-003": {
+          "fill_rate_pct": 90.17,
+          "total_cost": 5485.48,
+          "avg_inventory": 109.7,
+          "stockout_days": 41,
+          "orders": 38
+        },
+        "SKU-004": {
+          "fill_rate_pct": 78.12,
+          "total_cost": 7752.32,
+          "avg_inventory": 104.8,
+          "stockout_days": 93,
+          "orders": 30
+        },
+        "SKU-005": {
+          "fill_rate_pct": 87.86,
+          "total_cost": 1936.76,
+          "avg_inventory": 50.9,
+          "stockout_days": 51,
+          "orders": 39
+        }
+      },
+      "scenario": "supplier_delay_+4d",
+      "policy": "q_learning"
+    },
+    {
+      "total_cost": 18211.15,
+      "cost_per_day": 49.89,
+      "fill_rate_pct": 96.45,
+      "lost_sales_units": 1279,
+      "orders_placed": 255,
+      "avg_inventory_units": 314.8,
+      "inventory_turnover": 114.35,
+      "days_of_supply": 3.2,
+      "stockout_sku_days": 113,
+      "holding_cost": 6788.65,
+      "shortage_cost": 4107.5,
+      "ordering_cost": 7315.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 95.97,
+          "total_cost": 4197.96,
+          "avg_inventory": 67.6,
+          "stockout_days": 27,
+          "orders": 56
+        },
+        "SKU-002": {
+          "fill_rate_pct": 97.3,
+          "total_cost": 4313.7,
+          "avg_inventory": 47.4,
+          "stockout_days": 19,
+          "orders": 53
+        },
+        "SKU-003": {
+          "fill_rate_pct": 96.02,
+          "total_cost": 4574.08,
+          "avg_inventory": 59.0,
+          "stockout_days": 21,
+          "orders": 58
+        },
+        "SKU-004": {
+          "fill_rate_pct": 96.33,
+          "total_cost": 3709.7,
+          "avg_inventory": 86.5,
+          "stockout_days": 31,
+          "orders": 56
+        },
+        "SKU-005": {
+          "fill_rate_pct": 97.51,
+          "total_cost": 1415.71,
+          "avg_inventory": 54.4,
+          "stockout_days": 15,
+          "orders": 32
+        }
+      },
+      "scenario": "storage_cost_x2",
+      "policy": "reorder_point"
+    },
+    {
+      "total_cost": 70981.94,
+      "cost_per_day": 194.47,
+      "fill_rate_pct": 100.0,
+      "lost_sales_units": 0,
+      "orders_placed": 1819,
+      "avg_inventory_units": 904.4,
+      "inventory_turnover": 39.8,
+      "days_of_supply": 9.2,
+      "stockout_sku_days": 0,
+      "holding_cost": 20061.94,
+      "shortage_cost": 0.0,
+      "ordering_cost": 50920.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 15573.18,
+          "avg_inventory": 211.1,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-002": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 17750.3,
+          "avg_inventory": 136.3,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 16067.44,
+          "avg_inventory": 181.4,
+          "stockout_days": 0,
+          "orders": 359
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13337.92,
+          "avg_inventory": 288.6,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-005": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 8253.1,
+          "avg_inventory": 87.0,
+          "stockout_days": 0,
+          "orders": 365
+        }
+      },
+      "scenario": "storage_cost_x2",
+      "policy": "base_stock"
+    },
+    {
+      "total_cost": 55355.35,
+      "cost_per_day": 151.66,
+      "fill_rate_pct": 97.66,
+      "lost_sales_units": 844,
+      "orders_placed": 1807,
+      "avg_inventory_units": 83.9,
+      "inventory_turnover": 429.09,
+      "days_of_supply": 0.9,
+      "stockout_sku_days": 185,
+      "holding_cost": 1864.35,
+      "shortage_cost": 2911.0,
+      "ordering_cost": 50580.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 98.61,
+          "total_cost": 11617.14,
+          "avg_inventory": 18.3,
+          "stockout_days": 29,
+          "orders": 362
+        },
+        "SKU-002": {
+          "fill_rate_pct": 97.71,
+          "total_cost": 13769.8,
+          "avg_inventory": 12.2,
+          "stockout_days": 34,
+          "orders": 363
+        },
+        "SKU-003": {
+          "fill_rate_pct": 94.93,
+          "total_cost": 12657.76,
+          "avg_inventory": 18.2,
+          "stockout_days": 50,
+          "orders": 357
+        },
+        "SKU-004": {
+          "fill_rate_pct": 99.58,
+          "total_cost": 9553.12,
+          "avg_inventory": 28.0,
+          "stockout_days": 11,
+          "orders": 361
+        },
+        "SKU-005": {
+          "fill_rate_pct": 94.5,
+          "total_cost": 7757.53,
+          "avg_inventory": 7.3,
+          "stockout_days": 61,
+          "orders": 364
+        }
+      },
+      "scenario": "storage_cost_x2",
+      "policy": "greedy"
+    },
+    {
+      "total_cost": 20287.96,
+      "cost_per_day": 55.58,
+      "fill_rate_pct": 99.4,
+      "lost_sales_units": 216,
+      "orders_placed": 202,
+      "avg_inventory_units": 610.6,
+      "inventory_turnover": 58.95,
+      "days_of_supply": 6.2,
+      "stockout_sku_days": 32,
+      "holding_cost": 14107.96,
+      "shortage_cost": 575.0,
+      "ordering_cost": 5605.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 98.49,
+          "total_cost": 3865.14,
+          "avg_inventory": 105.3,
+          "stockout_days": 16,
+          "orders": 39
+        },
+        "SKU-002": {
+          "fill_rate_pct": 99.98,
+          "total_cost": 5474.1,
+          "avg_inventory": 112.4,
+          "stockout_days": 1,
+          "orders": 39
+        },
+        "SKU-003": {
+          "fill_rate_pct": 99.93,
+          "total_cost": 5636.72,
+          "avg_inventory": 151.3,
+          "stockout_days": 1,
+          "orders": 40
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 3496.04,
+          "avg_inventory": 174.4,
+          "stockout_days": 0,
+          "orders": 38
+        },
+        "SKU-005": {
+          "fill_rate_pct": 97.79,
+          "total_cost": 1815.96,
+          "avg_inventory": 67.2,
+          "stockout_days": 14,
+          "orders": 46
+        }
+      },
+      "scenario": "storage_cost_x2",
+      "policy": "q_learning"
+    },
+    {
+      "total_cost": 18479.66,
+      "cost_per_day": 50.63,
+      "fill_rate_pct": 97.71,
+      "lost_sales_units": 826,
+      "orders_placed": 184,
+      "avg_inventory_units": 448.6,
+      "inventory_turnover": 80.23,
+      "days_of_supply": 4.5,
+      "stockout_sku_days": 85,
+      "holding_cost": 4824.16,
+      "shortage_cost": 8380.5,
+      "ordering_cost": 5275.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 97.55,
+          "total_cost": 4160.31,
+          "avg_inventory": 97.7,
+          "stockout_days": 18,
+          "orders": 40
+        },
+        "SKU-002": {
+          "fill_rate_pct": 97.13,
+          "total_cost": 4874.2,
+          "avg_inventory": 66.8,
+          "stockout_days": 19,
+          "orders": 38
+        },
+        "SKU-003": {
+          "fill_rate_pct": 97.41,
+          "total_cost": 4633.24,
+          "avg_inventory": 82.3,
+          "stockout_days": 17,
+          "orders": 42
+        },
+        "SKU-004": {
+          "fill_rate_pct": 98.17,
+          "total_cost": 3506.36,
+          "avg_inventory": 125.2,
+          "stockout_days": 19,
+          "orders": 41
+        },
+        "SKU-005": {
+          "fill_rate_pct": 98.04,
+          "total_cost": 1305.55,
+          "avg_inventory": 76.6,
+          "stockout_days": 12,
+          "orders": 23
+        }
+      },
+      "scenario": "stockout_penalty_x3",
+      "policy": "reorder_point"
+    },
+    {
+      "total_cost": 60950.97,
+      "cost_per_day": 166.99,
+      "fill_rate_pct": 100.0,
+      "lost_sales_units": 0,
+      "orders_placed": 1819,
+      "avg_inventory_units": 904.4,
+      "inventory_turnover": 39.8,
+      "days_of_supply": 9.2,
+      "stockout_sku_days": 0,
+      "holding_cost": 10030.97,
+      "shortage_cost": 0.0,
+      "ordering_cost": 50920.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13261.59,
+          "avg_inventory": 211.1,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-002": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 15262.65,
+          "avg_inventory": 136.3,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-003": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 13418.72,
+          "avg_inventory": 181.4,
+          "stockout_days": 0,
+          "orders": 359
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 11231.46,
+          "avg_inventory": 288.6,
+          "stockout_days": 0,
+          "orders": 365
+        },
+        "SKU-005": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 7776.55,
+          "avg_inventory": 87.0,
+          "stockout_days": 0,
+          "orders": 365
+        }
+      },
+      "scenario": "stockout_penalty_x3",
+      "policy": "base_stock"
+    },
+    {
+      "total_cost": 60245.18,
+      "cost_per_day": 165.06,
+      "fill_rate_pct": 97.66,
+      "lost_sales_units": 844,
+      "orders_placed": 1807,
+      "avg_inventory_units": 83.9,
+      "inventory_turnover": 429.09,
+      "days_of_supply": 0.9,
+      "stockout_sku_days": 185,
+      "holding_cost": 932.18,
+      "shortage_cost": 8733.0,
+      "ordering_cost": 50580.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 98.61,
+          "total_cost": 12131.07,
+          "avg_inventory": 18.3,
+          "stockout_days": 29,
+          "orders": 362
+        },
+        "SKU-002": {
+          "fill_rate_pct": 97.71,
+          "total_cost": 14787.4,
+          "avg_inventory": 12.2,
+          "stockout_days": 34,
+          "orders": 363
+        },
+        "SKU-003": {
+          "fill_rate_pct": 94.93,
+          "total_cost": 15223.88,
+          "avg_inventory": 18.2,
+          "stockout_days": 50,
+          "orders": 357
+        },
+        "SKU-004": {
+          "fill_rate_pct": 99.58,
+          "total_cost": 9589.06,
+          "avg_inventory": 28.0,
+          "stockout_days": 11,
+          "orders": 361
+        },
+        "SKU-005": {
+          "fill_rate_pct": 94.5,
+          "total_cost": 8513.76,
+          "avg_inventory": 7.3,
+          "stockout_days": 61,
+          "orders": 364
+        }
+      },
+      "scenario": "stockout_penalty_x3",
+      "policy": "greedy"
+    },
+    {
+      "total_cost": 14383.98,
+      "cost_per_day": 39.41,
+      "fill_rate_pct": 99.4,
+      "lost_sales_units": 216,
+      "orders_placed": 202,
+      "avg_inventory_units": 610.6,
+      "inventory_turnover": 58.95,
+      "days_of_supply": 6.2,
+      "stockout_sku_days": 32,
+      "holding_cost": 7053.98,
+      "shortage_cost": 1725.0,
+      "ordering_cost": 5605.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 98.49,
+          "total_cost": 3492.57,
+          "avg_inventory": 105.3,
+          "stockout_days": 16,
+          "orders": 39
+        },
+        "SKU-002": {
+          "fill_rate_pct": 99.98,
+          "total_cost": 3432.05,
+          "avg_inventory": 112.4,
+          "stockout_days": 1,
+          "orders": 39
+        },
+        "SKU-003": {
+          "fill_rate_pct": 99.93,
+          "total_cost": 3468.36,
+          "avg_inventory": 151.3,
+          "stockout_days": 1,
+          "orders": 40
+        },
+        "SKU-004": {
+          "fill_rate_pct": 100.0,
+          "total_cost": 2223.02,
+          "avg_inventory": 174.4,
+          "stockout_days": 0,
+          "orders": 38
+        },
+        "SKU-005": {
+          "fill_rate_pct": 97.79,
+          "total_cost": 1767.98,
+          "avg_inventory": 67.2,
+          "stockout_days": 14,
+          "orders": 46
+        }
+      },
+      "scenario": "stockout_penalty_x3",
+      "policy": "q_learning"
+    },
+    {
+      "total_cost": 77887.24,
+      "cost_per_day": 213.39,
+      "fill_rate_pct": 57.08,
+      "lost_sales_units": 21691,
+      "orders_placed": 150,
+      "avg_inventory_units": 236.7,
+      "inventory_turnover": 213.56,
+      "days_of_supply": 1.7,
+      "stockout_sku_days": 827,
+      "holding_cost": 2481.23,
+      "shortage_cost": 71141.0,
+      "ordering_cost": 4265.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 56.71,
+          "total_cost": 17130.39,
+          "avg_inventory": 50.2,
+          "stockout_days": 174,
+          "orders": 32
+        },
+        "SKU-002": {
+          "fill_rate_pct": 55.05,
+          "total_cost": 18736.25,
+          "avg_inventory": 34.0,
+          "stockout_days": 172,
+          "orders": 30
+        },
+        "SKU-003": {
+          "fill_rate_pct": 54.89,
+          "total_cost": 19219.04,
+          "avg_inventory": 38.7,
+          "stockout_days": 183,
+          "orders": 33
+        },
+        "SKU-004": {
+          "fill_rate_pct": 56.77,
+          "total_cost": 18720.84,
+          "avg_inventory": 67.2,
+          "stockout_days": 167,
+          "orders": 33
+        },
+        "SKU-005": {
+          "fill_rate_pct": 66.33,
+          "total_cost": 4080.71,
+          "avg_inventory": 46.5,
+          "stockout_days": 131,
+          "orders": 22
+        }
+      },
+      "scenario": "crisis_surge_and_delay",
+      "policy": "reorder_point"
+    },
+    {
+      "total_cost": 54747.81,
+      "cost_per_day": 149.99,
+      "fill_rate_pct": 98.84,
+      "lost_sales_units": 584,
+      "orders_placed": 1814,
+      "avg_inventory_units": 191.1,
+      "inventory_turnover": 264.47,
+      "days_of_supply": 1.4,
+      "stockout_sku_days": 86,
+      "holding_cost": 2057.31,
+      "shortage_cost": 1905.5,
+      "ordering_cost": 50785.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 99.58,
+          "total_cost": 11541.54,
+          "avg_inventory": 43.1,
+          "stockout_days": 3,
+          "orders": 364
+        },
+        "SKU-002": {
+          "fill_rate_pct": 98.42,
+          "total_cost": 13659.2,
+          "avg_inventory": 21.3,
+          "stockout_days": 18,
+          "orders": 362
+        },
+        "SKU-003": {
+          "fill_rate_pct": 98.45,
+          "total_cost": 12024.24,
+          "avg_inventory": 40.2,
+          "stockout_days": 17,
+          "orders": 361
+        },
+        "SKU-004": {
+          "fill_rate_pct": 99.71,
+          "total_cost": 9787.8,
+          "avg_inventory": 74.7,
+          "stockout_days": 1,
+          "orders": 365
+        },
+        "SKU-005": {
+          "fill_rate_pct": 95.72,
+          "total_cost": 7735.02,
+          "avg_inventory": 11.9,
+          "stockout_days": 47,
+          "orders": 362
+        }
+      },
+      "scenario": "crisis_surge_and_delay",
+      "policy": "base_stock"
+    },
+    {
+      "total_cost": 130043.07,
+      "cost_per_day": 356.28,
+      "fill_rate_pct": 43.12,
+      "lost_sales_units": 28747,
+      "orders_placed": 1357,
+      "avg_inventory_units": 6.4,
+      "inventory_turnover": 7890.74,
+      "days_of_supply": 0.0,
+      "stockout_sku_days": 1627,
+      "holding_cost": 74.07,
+      "shortage_cost": 92099.0,
+      "ordering_cost": 37870.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 42.11,
+          "total_cost": 29035.65,
+          "avg_inventory": 1.2,
+          "stockout_days": 334,
+          "orders": 271
+        },
+        "SKU-002": {
+          "fill_rate_pct": 47.46,
+          "total_cost": 28575.0,
+          "avg_inventory": 1.1,
+          "stockout_days": 326,
+          "orders": 246
+        },
+        "SKU-003": {
+          "fill_rate_pct": 44.88,
+          "total_cost": 31028.84,
+          "avg_inventory": 1.7,
+          "stockout_days": 317,
+          "orders": 314
+        },
+        "SKU-004": {
+          "fill_rate_pct": 39.37,
+          "total_cost": 30370.6,
+          "avg_inventory": 1.5,
+          "stockout_days": 338,
+          "orders": 238
+        },
+        "SKU-005": {
+          "fill_rate_pct": 47.61,
+          "total_cost": 11032.98,
+          "avg_inventory": 0.9,
+          "stockout_days": 312,
+          "orders": 288
+        }
+      },
+      "scenario": "crisis_surge_and_delay",
+      "policy": "greedy"
+    },
+    {
+      "total_cost": 59052.67,
+      "cost_per_day": 161.79,
+      "fill_rate_pct": 69.22,
+      "lost_sales_units": 15558,
+      "orders_placed": 204,
+      "avg_inventory_units": 330.7,
+      "inventory_turnover": 152.85,
+      "days_of_supply": 2.4,
+      "stockout_sku_days": 578,
+      "holding_cost": 3944.67,
+      "shortage_cost": 49473.0,
+      "ordering_cost": 5635.0,
+      "per_sku": {
+        "SKU-001": {
+          "fill_rate_pct": 58.03,
+          "total_cost": 16706.16,
+          "avg_inventory": 54.7,
+          "stockout_days": 167,
+          "orders": 32
+        },
+        "SKU-002": {
+          "fill_rate_pct": 73.96,
+          "total_cost": 12549.85,
+          "avg_inventory": 69.3,
+          "stockout_days": 104,
+          "orders": 40
+        },
+        "SKU-003": {
+          "fill_rate_pct": 76.84,
+          "total_cost": 11724.84,
+          "avg_inventory": 87.5,
+          "stockout_days": 102,
+          "orders": 46
+        },
+        "SKU-004": {
+          "fill_rate_pct": 64.69,
+          "total_cost": 15694.84,
+          "avg_inventory": 82.9,
+          "stockout_days": 145,
+          "orders": 35
+        },
+        "SKU-005": {
+          "fill_rate_pct": 88.48,
+          "total_cost": 2376.98,
+          "avg_inventory": 36.3,
+          "stockout_days": 60,
+          "orders": 51
+        }
+      },
+      "scenario": "crisis_surge_and_delay",
+      "policy": "q_learning"
+    }
+  ],
+  "best_per_scenario": {
+    "baseline": {
+      "policy": "reorder_point",
+      "total_cost": 12892.66,
+      "fill_rate_pct": 97.71
+    },
+    "demand_surge_+40pct": {
+      "policy": "q_learning",
+      "total_cost": 20956.41,
+      "fill_rate_pct": 95.22
+    },
+    "demand_drop_-30pct": {
+      "policy": "reorder_point",
+      "total_cost": 10093.6,
+      "fill_rate_pct": 99.93
+    },
+    "supplier_delay_+4d": {
+      "policy": "q_learning",
+      "total_cost": 30439.05,
+      "fill_rate_pct": 81.1
+    },
+    "storage_cost_x2": {
+      "policy": "reorder_point",
+      "total_cost": 18211.15,
+      "fill_rate_pct": 96.45
+    },
+    "stockout_penalty_x3": {
+      "policy": "q_learning",
+      "total_cost": 14383.98,
+      "fill_rate_pct": 99.4
+    },
+    "crisis_surge_and_delay": {
+      "policy": "base_stock",
+      "total_cost": 54747.81,
+      "fill_rate_pct": 98.84
+    }
+  },
+  "forecast_backtest": {
+    "series": "synthetic seasonal series, 120 days, seed 9",
+    "best_method": "seasonal_naive",
+    "methods": [
+      {
+        "method": "moving_average",
+        "mae": 4.040816326530612,
+        "rmse": 4.690415759823429,
+        "mape": 14.607583638817905
+      },
+      {
+        "method": "weighted_moving_average",
+        "mae": 5.387755102040815,
+        "rmse": 5.787147088900663,
+        "mape": 17.835968128174322
+      },
+      {
+        "method": "exponential_smoothing",
+        "mae": 5.463169401076649,
+        "rmse": 5.867102113578669,
+        "mape": 18.029377945263217
+      },
+      {
+        "method": "holt_linear",
+        "mae": 11.418227123891397,
+        "rmse": 12.486127643185466,
+        "mape": 36.354088960060864
+      },
+      {
+        "method": "seasonal_naive",
+        "mae": 3.2857142857142856,
+        "rmse": 4.0,
+        "mape": 10.47550102641252
+      },
+      {
+        "method": "linear_regression",
+        "mae": 4.272592747202919,
+        "rmse": 4.832304906089589,
+        "mape": 15.14552884053019
+      }
+    ]
+  },
+  "runtime_seconds": 11.72
+}
