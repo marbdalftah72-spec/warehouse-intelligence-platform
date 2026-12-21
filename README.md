@@ -86,3 +86,12 @@ scenario planning.
 - Q-learning is tabular with bucketed states; it is a transparent,
   inspectable agent, not a deep RL system.
 - Costs are configurable per product; defaults are illustrative.
+
+
+## 📸 Project Snapshot
+
+![Warehouse Intelligence Platform project cover](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Warehouse%20Intelligence&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Warehouse Intelligence Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=warehouse-intelligence-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
